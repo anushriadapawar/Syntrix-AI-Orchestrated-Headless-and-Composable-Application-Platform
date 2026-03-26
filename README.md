@@ -120,4 +120,5 @@ so that one system can work everywhere without rewriting code.
 ## Authors
 
 Team Syntrix
+
 Hackathon Project
